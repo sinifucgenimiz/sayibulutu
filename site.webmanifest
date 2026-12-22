@@ -1,0 +1,16 @@
+{
+ "name": "Sayı Bulutu",
+ "short_name": "Sayı Bulutu",
+ "lang": "tr",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#58c7ee",
+ "theme_color": "#58c7ee",
+ "icons": [
+  {
+   "src": "simge.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
